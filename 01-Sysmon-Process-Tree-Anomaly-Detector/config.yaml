@@ -1,0 +1,75 @@
+# Rules and thresholds. Edit this file, no code change needed.
+severity_weights: {LOW: 5, MEDIUM: 15, HIGH: 30}
+
+parent_child_rules:
+  - name: Office app started a shell
+    severity: HIGH
+    mitre: "T1566.001 Spearphishing Attachment"
+    parents: [winword.exe, excel.exe, powerpnt.exe, outlook.exe]
+    children: [cmd.exe, powershell.exe, wscript.exe, cscript.exe, mshta.exe, rundll32.exe, regsvr32.exe]
+  - name: WMI started a shell
+    severity: HIGH
+    mitre: "T1047 Windows Management Instrumentation"
+    parents: [wmiprvse.exe]
+    children: [cmd.exe, powershell.exe]
+  - name: Browser started a shell
+    severity: MEDIUM
+    mitre: "T1189 Drive-by Compromise"
+    parents: [chrome.exe, msedge.exe, firefox.exe]
+    children: [cmd.exe, powershell.exe, mshta.exe]
+  - name: Script host started LOLBin
+    severity: MEDIUM
+    mitre: "T1218 System Binary Proxy Execution"
+    parents: [wscript.exe, cscript.exe, mshta.exe]
+    children: [powershell.exe, certutil.exe, bitsadmin.exe, rundll32.exe]
+
+cmdline_rules:
+  - name: Encoded PowerShell
+    severity: HIGH
+    mitre: "T1059.001 PowerShell"
+    image: powershell.exe
+    pattern: '-(enc|encodedcommand|e)\s+[A-Za-z0-9+/=]{20,}'
+  - name: PowerShell download cradle
+    severity: HIGH
+    mitre: "T1105 Ingress Tool Transfer"
+    pattern: '(iex|invoke-expression).*(downloadstring|webclient|invoke-webrequest)|downloadfile'
+  - name: Certutil download
+    severity: HIGH
+    mitre: "T1105 Ingress Tool Transfer"
+    image: certutil.exe
+    pattern: '-urlcache.*http'
+  - name: Hidden window or bypass flags
+    severity: MEDIUM
+    mitre: "T1562 Impair Defenses"
+    pattern: '-(w|windowstyle)\s+hidden|-ep\s+bypass|-executionpolicy\s+bypass'
+  - name: Shadow copy delete
+    severity: HIGH
+    mitre: "T1490 Inhibit System Recovery"
+    pattern: 'vssadmin(\.exe)?\s+delete\s+shadows|wmic\s+shadowcopy\s+delete'
+  - name: Scheduled task created
+    severity: MEDIUM
+    mitre: "T1053.005 Scheduled Task"
+    image: schtasks.exe
+    pattern: '/create'
+  - name: Account discovery burst command
+    severity: LOW
+    mitre: "T1087 Account Discovery"
+    pattern: '^(whoami|net\s+user|net\s+group|nltest)'
+
+thresholds:
+  max_depth: 4
+  fanout_count: 5
+  fanout_seconds: 60
+  fanout_ignore: [explorer.exe, services.exe, svchost.exe, wininit.exe, msiexec.exe]
+  normal_ports: [80, 443]
+  office_apps: [winword.exe, excel.exe, powerpnt.exe, outlook.exe]
+  script_hosts: [wscript.exe, cscript.exe, mshta.exe, powershell.exe, rundll32.exe, regsvr32.exe]
+  system_binary_names: [svchost.exe, lsass.exe, csrss.exe, services.exe, winlogon.exe, explorer.exe]
+  user_writable_dirs: ["\\users\\", "\\temp\\", "\\programdata\\", "\\appdata\\"]
+  exec_extensions: [".exe", ".dll", ".scr", ".bat", ".ps1"]
+  expected_parents:
+    lsass.exe: [wininit.exe]
+    services.exe: [wininit.exe]
+    winlogon.exe: [smss.exe]
+    svchost.exe: [services.exe, msmpeng.exe]
+  levels: {medium: 20, high: 50, critical: 80}
