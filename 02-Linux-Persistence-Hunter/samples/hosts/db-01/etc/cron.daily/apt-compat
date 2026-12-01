@@ -1,0 +1,2 @@
+#!/bin/sh
+[ -x /usr/lib/apt/apt.systemd.daily ] && /usr/lib/apt/apt.systemd.daily update

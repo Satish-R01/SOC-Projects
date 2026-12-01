@@ -1,0 +1,7 @@
+{
+ "/etc/ld.so.preload": "2026-11-22T23:41:12",
+ "/etc/passwd": "2026-11-22T23:39:50",
+ "/etc/sudoers.d/90-support": "2026-11-22T23:40:02",
+ "/home/satish/.bashrc": "2026-11-22T23:44:20",
+ "/etc/cron.d/mysql-backup": "2026-08-14T09:00:00"
+}

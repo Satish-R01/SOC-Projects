@@ -1,0 +1,116 @@
+# Rules and thresholds for the persistence hunter.
+# Weights: LOW 10, MEDIUM 25, HIGH 45, CRITICAL 70
+severity_weights:
+  LOW: 10
+  MEDIUM: 25
+  HIGH: 45
+  CRITICAL: 70
+
+levels:            # host score -> level
+  CRITICAL: 80
+  HIGH: 55
+  MEDIUM: 25
+  LOW: 1
+
+cluster_bonus: 10          # added when 2 or more mechanisms share one indicator
+recent_bonus: 5            # added when the file changed after baseline_date
+baseline_date: "2026-11-01"
+
+suspicious_dirs:           # a program running from here is odd
+  - /tmp/
+  - /var/tmp/
+  - /dev/shm/
+  - /run/shm/
+
+# Regex patterns checked on command lines (cron, systemd, profiles, rc.local)
+command_patterns:
+  - id: CMD-PIPE-SHELL
+    regex: '(curl|wget)\b[^|;]*\|\s*(ba|z)?sh'
+    severity: HIGH
+    title: Downloads a script and pipes it to a shell
+    mitre: T1105
+  - id: CMD-REVSHELL
+    regex: '(/dev/tcp/|nc(at)?\s+(-\w+\s+)*-e\s|bash\s+-i\s*>&|mkfifo\s+\S+\s*;?\s*nc)'
+    severity: CRITICAL
+    title: Reverse shell pattern
+    mitre: T1059.004
+  - id: CMD-B64
+    regex: 'base64\s+(-d|--decode)[^|]*\|\s*(ba|z)?sh'
+    severity: HIGH
+    title: Decodes base64 and runs it
+    mitre: T1027
+  - id: CMD-TMP-EXEC
+    regex: '(^|[\s;&|=])(/tmp/|/var/tmp/|/dev/shm/)\S*'
+    severity: MEDIUM
+    title: Runs a file from a temp folder
+    mitre: T1036.005
+  - id: CMD-HIDDEN
+    regex: '(^|[\s;&|=])/[^\s]*/\.[A-Za-z0-9_-]+(/|\s|$)'
+    severity: MEDIUM
+    title: Uses a hidden file or folder
+    mitre: T1564.001
+  - id: CMD-MINER
+    regex: '(xmrig|minerd|stratum\+tcp|cpuminer)'
+    severity: HIGH
+    title: Crypto miner keyword
+    mitre: T1496
+
+mitre_by_kind:
+  cron: T1053.003
+  systemd: T1543.002
+  ssh_keys: T1098.004
+  shell_profile: T1546.004
+  rc_local: T1037.004
+  ld_preload: T1574.006
+  passwd: T1136.001
+  sudoers: T1548.003
+
+# SSH key comments that are allowed on this fleet
+allowed_key_comments:
+  - satish.admin@soc-lab
+  - deploy@ci-runner
+
+# Accounts that may have a login shell
+login_users:
+  - root
+  - satish
+  - deploy
+  - ubuntu
+
+nologin_shells:
+  - /usr/sbin/nologin
+  - /bin/false
+  - /sbin/nologin
+  - /bin/sync
+
+# systemd units that are normal in /etc/systemd/system
+known_units:
+  - ssh.service
+  - cron.service
+  - nginx.service
+  - mysql.service
+  - rsyslog.service
+  - apt-daily.timer
+
+# sudoers: users that may have NOPASSWD ALL
+sudo_nopasswd_ok:
+  - root
+  - satish
+
+# Extra patterns for shell profile files only
+profile_patterns:
+  - id: PROF-ALIAS-HIJACK
+    regex: '^\s*alias\s+(sudo|ssh|su|scp)\s*='
+    severity: HIGH
+    title: Alias replaces sudo, ssh or su
+    mitre: T1546.004
+  - id: PROF-PROMPT-CMD
+    regex: 'PROMPT_COMMAND\s*=.*(curl|wget|nc\s|/dev/tcp|base64)'
+    severity: HIGH
+    title: PROMPT_COMMAND runs a network or encoded command
+    mitre: T1546.004
+  - id: PROF-LD-PRELOAD
+    regex: '(export\s+)?LD_PRELOAD\s*='
+    severity: HIGH
+    title: LD_PRELOAD set in a profile
+    mitre: T1574.006

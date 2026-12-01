@@ -1,0 +1,11 @@
+[Unit]
+Description=OpenBSD Secure Shell server
+After=network.target
+
+[Service]
+ExecStart=/usr/sbin/sshd -D
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

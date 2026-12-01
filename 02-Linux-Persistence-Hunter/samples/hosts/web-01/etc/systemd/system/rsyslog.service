@@ -1,0 +1,11 @@
+[Unit]
+Description=System Logging Service
+After=network.target
+
+[Service]
+ExecStart=/usr/sbin/rsyslogd -n -iNONE
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

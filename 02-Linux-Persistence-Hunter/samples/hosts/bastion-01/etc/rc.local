@@ -1,0 +1,3 @@
+#!/bin/sh -e
+echo 'bastion up' >> /var/log/boot-note.log
+exit 0
