@@ -1,0 +1,63 @@
+# Rules and thresholds for the AD attack detector.
+severity_weights:        # used for the incident score
+  LOW: 10
+  MEDIUM: 25
+  HIGH: 45
+  CRITICAL: 70
+
+levels:                  # incident score -> level
+  CRITICAL: 100
+  HIGH: 60
+  MEDIUM: 25
+  LOW: 1
+
+stage_bonus: 15          # added for every extra attack stage in one incident
+chain_window_minutes: 120  # alerts that share an entity and are this close are one incident
+
+domain_controllers:
+  - DC01
+  - DC02
+
+# AS-REP roasting: 4768 with pre-authentication type 0
+asrep:
+  allow_users: [svc-legacy-print]   # known accounts that really need no pre-auth
+  burst_users: 3                    # this many users from one IP in the window is a sweep
+  window_minutes: 10
+
+# DCSync: 4662 with these replication rights from a non-DC account
+dcsync:
+  guids:
+    1131f6aa-9c07-11d1-f79f-00c04fc2dcd2: DS-Replication-Get-Changes
+    1131f6ad-9c07-11d1-f79f-00c04fc2dcd2: DS-Replication-Get-Changes-All
+    89e95b76-444d-4c62-991a-0facbeda640c: DS-Replication-Get-Changes-In-Filtered-Set
+  allow_accounts: [MSOL_a1b2c3d4e5f6]   # Azure AD Connect sync account
+
+# Pass-the-hash: NTLM network logons from one source to many hosts
+pth:
+  hosts_threshold: 3
+  window_minutes: 15
+  allow_sources: [10.10.5.20]       # patch server that uses NTLM on purpose
+
+# Password spray: failed logons for many users from one IP
+spray:
+  users_threshold: 6
+  window_minutes: 15
+
+# Privileged group changes
+groups:
+  privileged: [Domain Admins, Enterprise Admins, Administrators, Schema Admins, Backup Operators]
+  allow_actors: [it-admin01]
+  business_hours: [8, 19]           # changes outside this are one level higher
+
+# MITRE ATT&CK per detection
+mitre:
+  ASREP-ROAST: {id: T1558.004, tactic: Credential Access}
+  DCSYNC: {id: T1003.006, tactic: Credential Access}
+  PTH-LATERAL: {id: T1550.002, tactic: Lateral Movement}
+  PTH-NEWCREDS: {id: T1550.002, tactic: Defense Evasion}
+  SPRAY: {id: T1110.003, tactic: Credential Access}
+  SPRAY-SUCCESS: {id: T1078, tactic: Initial Access}
+  GROUP-PRIV: {id: T1098, tactic: Persistence}
+
+# order of the kill chain, used for the timeline and stage count
+tactic_order: [Initial Access, Credential Access, Defense Evasion, Lateral Movement, Persistence]
