@@ -1,0 +1,59 @@
+# Rules and thresholds for the CloudTrail threat hunter.
+severity_weights:          # used for the incident score
+  LOW: 10
+  MEDIUM: 25
+  HIGH: 45
+  CRITICAL: 70
+
+levels:                    # incident score -> level
+  CRITICAL: 100
+  HIGH: 60
+  MEDIUM: 25
+  LOW: 1
+
+stage_bonus: 15            # added for every extra tactic in one incident
+chain_window_minutes: 180  # alerts that share a principal or IP and are this close are one incident
+
+# regions the company really uses, anything else is odd
+allowed_regions: [ap-south-1, us-east-1]
+
+# IPs of the office VPN and CI runners (fake ranges)
+trusted_cidrs: [203.0.113.0/27, 10.0.0.0/8]
+
+# principals that are allowed to do admin work (still logged, never escalated)
+admin_allowlist: [arn:aws:iam::111122223333:user/cloud-admin]
+
+console_bruteforce:
+  failures: 5
+  window_minutes: 10
+
+recon:
+  calls: 25                # List/Describe/Get calls by one principal in the window
+  denied_ratio: 0.3        # share of AccessDenied answers that makes it look like probing
+  window_minutes: 15
+
+s3_exfil:
+  objects: 30              # GetObject by one principal on one bucket in the window
+  window_minutes: 20
+
+logging_events: [StopLogging, DeleteTrail, UpdateTrail, PutEventSelectors, DeleteFlowLogs,
+                 DeleteDetector, DisableSecurityHub, DeleteConfigurationRecorder]
+
+privesc_events: [CreateAccessKey, CreateLoginProfile, UpdateLoginProfile, AttachUserPolicy,
+                 AttachRolePolicy, PutUserPolicy, PutRolePolicy, AddUserToGroup,
+                 UpdateAssumeRolePolicy, CreatePolicyVersion]
+admin_policy_markers: [AdministratorAccess, IAMFullAccess, '"Action": "*"', '"Action":"*"']
+
+mitre:
+  ROOT_USAGE:      {id: T1078.004, name: "Valid Accounts: Cloud Accounts", tactic: Initial Access, severity: HIGH}
+  CONSOLE_NO_MFA:  {id: T1078.004, name: "Valid Accounts: Cloud Accounts", tactic: Initial Access, severity: MEDIUM}
+  CONSOLE_BRUTE:   {id: T1110.001, name: "Brute Force: Password Guessing", tactic: Credential Access, severity: HIGH}
+  RECON_BURST:     {id: T1580, name: "Cloud Infrastructure Discovery", tactic: Discovery, severity: MEDIUM}
+  IAM_PRIVESC:     {id: T1098.001, name: "Account Manipulation: Additional Cloud Credentials", tactic: Persistence, severity: HIGH}
+  LOGGING_TAMPER:  {id: T1562.008, name: "Impair Defenses: Disable Cloud Logs", tactic: Defense Evasion, severity: CRITICAL}
+  S3_PUBLIC:       {id: T1537, name: "Transfer Data to Cloud Account", tactic: Exfiltration, severity: HIGH}
+  S3_EXFIL:        {id: T1530, name: "Data from Cloud Storage", tactic: Collection, severity: HIGH}
+  UNUSUAL_REGION:  {id: T1535, name: "Unused/Unsupported Cloud Regions", tactic: Defense Evasion, severity: MEDIUM}
+
+tactic_order: [Initial Access, Credential Access, Discovery, Persistence, Privilege Escalation,
+               Defense Evasion, Collection, Exfiltration]
