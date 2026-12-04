@@ -8,5 +8,6 @@ SOC and blue team tools I build while learning detection, log analysis and incid
 | 02 | [Linux Persistence Hunter](./02-Linux-Persistence-Hunter) | Reads saved Linux host files and finds cron, systemd, SSH key, shell profile, ld.so.preload, passwd and sudoers persistence, links findings that share an indicator and scores each host | Python, YAML, pytest |
 | 03 | [AD Attack Detector](./03-AD-Attack-Detector) | Finds AS-REP roasting, DCSync, pass-the-hash, password spray and risky group changes in Windows Security events, joins them into scored incidents with MITRE mapping | Python, YAML, pytest |
 | 04 | [CloudTrail Threat Hunter](./04-CloudTrail-Threat-Hunter) | Hunts AWS CloudTrail logs for console brute force, no-MFA logins, cloud recon, IAM privilege escalation, disabled logging, public S3 buckets and bulk downloads, joins them into scored incidents with MITRE mapping | Python, YAML, pytest |
+| 05 | [Ransomware Behavior Detector](./05-Ransomware-Behavior-Detector) | Finds ransomware steps in saved host events (shadow copy deletion, backup service stops, Defender tampering, PsExec, mass renames, ransom notes), joins them into scored incidents with MITRE mapping and says if encryption has started | Python, YAML, pytest |
 
 Satish R - https://www.linkedin.com/in/cybersatish

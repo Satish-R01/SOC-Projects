@@ -1,0 +1,22 @@
+# Ransomware Behavior Detector settings
+mass_rename:
+  min_files: 25          # renames to the same new extension on one host
+  window_seconds: 120
+ransom_note:
+  min_dirs: 3            # same note name dropped in this many folders
+  names: [readme_decrypt.txt, how_to_restore_files.txt, restore-my-files.txt, "!!!_read_me_!!!.txt"]
+suspicious_extensions: [.locked, .enc, .crypt, .lockbit, .akira, .xyz9]
+protected_services: [vss, swprv, sqlserveragent, mssqlserver, veeambackupsvc, wsearch, windefend, sense]
+stage_weights:        # points per kill-chain stage seen on the host
+  initial_access: 10
+  execution: 10
+  defense_evasion: 15
+  lateral_movement: 15
+  inhibit_recovery: 25
+  impact: 35
+severity_points:
+  low: 3
+  medium: 8
+  high: 15
+  critical: 25
+incident_gap_seconds: 3600   # findings on one host within this gap join one incident
