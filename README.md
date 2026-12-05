@@ -9,5 +9,6 @@ SOC and blue team tools I build while learning detection, log analysis and incid
 | 03 | [AD Attack Detector](./03-AD-Attack-Detector) | Finds AS-REP roasting, DCSync, pass-the-hash, password spray and risky group changes in Windows Security events, joins them into scored incidents with MITRE mapping | Python, YAML, pytest |
 | 04 | [CloudTrail Threat Hunter](./04-CloudTrail-Threat-Hunter) | Hunts AWS CloudTrail logs for console brute force, no-MFA logins, cloud recon, IAM privilege escalation, disabled logging, public S3 buckets and bulk downloads, joins them into scored incidents with MITRE mapping | Python, YAML, pytest |
 | 05 | [Ransomware Behavior Detector](./05-Ransomware-Behavior-Detector) | Finds ransomware steps in saved host events (shadow copy deletion, backup service stops, Defender tampering, PsExec, mass renames, ransom notes), joins them into scored incidents with MITRE mapping and says if encryption has started | Python, YAML, pytest |
+| 06 | [Lateral Movement Detector](./06-Lateral-Movement-Detector) | Finds SMB, RDP, PsExec, WMI and remote scheduled task hops in saved host events, joins them into a movement path per incident, scores it and flags when tier 0 (domain controller) is reached, with MITRE mapping | Python, YAML, pytest |
 
 Satish R - https://www.linkedin.com/in/cybersatish

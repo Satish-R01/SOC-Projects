@@ -1,0 +1,17 @@
+# Lateral Movement Detector settings
+admin_workstations: [10.20.9.5, 10.20.9.6]     # jump hosts / PAWs, logons from here are expected
+tier0_hosts: [DC-01, DC-02]                    # reaching these raises the score a lot
+privileged_users: [administrator, svc_backup, svc_sql, helpdesk_admin]
+fanout:
+  min_hosts: 4            # one source logging on to this many hosts ...
+  window_seconds: 600     # ... inside this window
+remote_logon_types: [3, 10]
+admin_shares: [admin$, c$, ipc$]
+baseline_pairs:         # normal "user -> host" pairs, anything else for privileged users is "new edge"
+  - [svc_backup, SRV-BACKUP-01]
+  - [helpdesk_admin, WS-FIN-01]
+  - [svc_sql, SRV-DB-01]
+severity_points: {low: 3, medium: 8, high: 15, critical: 25}
+hop_points: 10
+tier0_bonus: 20
+incident_gap_seconds: 3600

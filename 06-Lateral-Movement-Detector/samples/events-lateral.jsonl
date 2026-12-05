@@ -1,0 +1,165 @@
+{"ts": "2026-03-14T10:12:36Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 11}
+{"ts": "2026-03-14T13:23:29Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T09:13:19Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T14:47:41Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T14:33:39Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T10:05:35Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T13:52:16Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T11:18:54Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T12:14:02Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T15:18:54Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T13:09:00Z", "host": "SRV-FILE-01", "event": "logon", "user": "helpdesk_admin", "logon_type": 3, "src_host": "SRV-APP-01"}
+{"ts": "2026-03-14T16:31:10Z", "host": "SRV-BACKUP-01", "event": "logon", "user": "svc_sql", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T11:43:49Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T14:12:36Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T12:31:13Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T12:07:01Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T10:47:41Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T13:09:30Z", "host": "SRV-FILE-01", "event": "process_create", "parent": "C:\\Windows\\System32\\wbem\\WmiPrvSE.exe", "cmd": "cmd.exe /c whoami /all", "src_host": "SRV-APP-01"}
+{"ts": "2026-03-14T10:54:42Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T16:30:10Z", "host": "SRV-DB-01", "event": "logon", "user": "svc_sql", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T14:19:37Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T08:03:09Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T15:22:46Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T08:49:07Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T08:22:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T12:24:12Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T11:36:48Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T13:21:00Z", "host": "DC-01", "event": "logon", "user": "administrator", "logon_type": 10, "src_host": "SRV-FILE-01"}
+{"ts": "2026-03-14T11:57:51Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T14:37:31Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T14:40:40Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 11}
+{"ts": "2026-03-14T09:59:17Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T11:34:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T08:33:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T09:17:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T13:06:18Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T12:38:14Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T15:11:53Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T12:18:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T10:28:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T09:44:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T13:02:09Z", "host": "SRV-APP-01", "event": "service_install", "service": "PSEXESVC", "path": "%SystemRoot%\\PSEXESVC.exe", "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T14:08:44Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T11:04:52Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T11:45:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T13:40:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T15:15:45Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T11:29:47Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T11:53:59Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T18:00:00Z", "host": "WS-HR-03", "event": "logon", "user": "bob", "logon_type": 10, "src_host": "WS-HR-01"}
+{"ts": "2026-03-14T08:00:00Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T13:13:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T08:21:03Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T13:55:25Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T14:05:35Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T15:32:56Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T10:40:40Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T10:50:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T11:15:45Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T11:32:56Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T10:39:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T08:24:12Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T15:08:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T09:23:29Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T09:09:27Z", "host": "WS-FIN-01", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T14:44:32Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T15:53:59Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T11:50:50Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T12:21:03Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T11:25:55Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T08:31:13Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T13:16:28Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T10:37:31Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T12:00:00Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T12:35:05Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T09:48:24Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T15:46:58Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T13:09:27Z", "host": "WS-FIN-01", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T13:34:22Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T15:57:51Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 11}
+{"ts": "2026-03-14T13:24:00Z", "host": "DC-01", "event": "sched_task", "task": "Updater", "cmd": "cmd.exe /c copy \\\\SRV-FILE-01\\c$\\tools\\a.exe", "src_host": "SRV-FILE-01"}
+{"ts": "2026-03-14T10:44:32Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T09:55:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T10:08:44Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T15:29:47Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T11:23:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T16:33:10Z", "host": "WS-FIN-04", "event": "logon", "user": "svc_sql", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T12:28:04Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T11:39:57Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T10:19:37Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T15:19:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T12:29:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T14:58:34Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T13:20:20Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T10:33:39Z", "host": "WS-FIN-01", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T09:55:25Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T09:41:23Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T08:42:06Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T15:25:55Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T09:20:20Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T12:56:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T10:30:30Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T14:30:30Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T14:57:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T08:35:05Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T13:02:00Z", "host": "SRV-APP-01", "event": "logon", "user": "helpdesk_admin", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T13:13:19Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T10:58:34Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T11:11:53Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T12:10:10Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T10:01:43Z", "host": "WS-FIN-01", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T08:07:01Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T09:05:00Z", "host": "SRV-APP-01", "event": "logon", "user": "administrator", "logon_type": 10, "src_host": "10.20.9.5"}
+{"ts": "2026-03-14T09:45:15Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T15:50:50Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T08:11:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T08:56:08Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T02:00:00Z", "host": "SRV-BACKUP-01", "event": "logon", "user": "svc_backup", "logon_type": 3, "src_host": "SRV-FILE-01"}
+{"ts": "2026-03-14T15:43:49Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T13:59:17Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T14:35:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T13:02:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T14:54:42Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T08:17:11Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T13:27:21Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T08:14:02Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T08:00:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T12:56:08Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T09:06:18Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T16:32:10Z", "host": "WS-FIN-03", "event": "logon", "user": "svc_sql", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T14:24:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T08:38:14Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T12:17:11Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 11}
+{"ts": "2026-03-14T09:34:22Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T13:41:23Z", "host": "WS-FIN-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T09:06:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T13:02:04Z", "host": "SRV-APP-01", "event": "share_access", "user": "helpdesk_admin", "share": "ADMIN$", "src_host": "WS-HR-02"}
+{"ts": "2026-03-14T12:07:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "carol", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T10:26:38Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T14:01:43Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T12:42:06Z", "host": "WS-HR-02", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T15:36:48Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T10:51:33Z", "host": "WS-HR-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T14:46:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T11:22:46Z", "host": "WS-FIN-02", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T08:10:10Z", "host": "WS-HR-02", "event": "logon", "user": "dave", "logon_type": 2}
+{"ts": "2026-03-14T12:03:09Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T12:49:07Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T09:27:21Z", "host": "WS-HR-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T09:02:26Z", "host": "WS-FIN-02", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T11:46:58Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T09:16:28Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T09:52:16Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T10:01:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "bob", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T13:45:15Z", "host": "WS-FIN-02", "event": "logon", "user": "alice", "logon_type": 11}
+{"ts": "2026-03-14T11:12:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "alice", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T13:48:24Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 2}
+{"ts": "2026-03-14T14:26:38Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T16:34:10Z", "host": "WS-FIN-01", "event": "logon", "user": "svc_sql", "logon_type": 3, "src_host": "WS-FIN-02"}
+{"ts": "2026-03-14T15:04:52Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 11}
+{"ts": "2026-03-14T15:39:57Z", "host": "WS-FIN-01", "event": "logon", "user": "carol", "logon_type": 11}
+{"ts": "2026-03-14T13:51:05Z", "host": "SRV-FILE-01", "event": "logon", "user": "dave", "logon_type": 3, "src_host": "WS-FIN-01"}
+{"ts": "2026-03-14T13:02:26Z", "host": "WS-FIN-01", "event": "logon", "user": "bob", "logon_type": 2}
+{"ts": "2026-03-14T08:28:04Z", "host": "WS-FIN-01", "event": "logon", "user": "alice", "logon_type": 2}
+{"ts": "2026-03-14T14:51:33Z", "host": "WS-FIN-01", "event": "logon", "user": "dave", "logon_type": 11}
