@@ -1,0 +1,17 @@
+# Tune this to your own environment (sample values for the lab)
+allowed_lsass_readers:        # images that may legitimately open lsass.exe
+  - c:\windows\system32\wininit.exe
+  - c:\windows\system32\csrss.exe
+  - c:\windows\system32\svchost.exe
+  - c:\program files\windows defender\msmpeng.exe
+  - c:\program files\edr\edragent.exe
+suspicious_access_masks:      # GrantedAccess values that allow memory read
+  - "0x1010"
+  - "0x1410"
+  - "0x1438"
+  - "0x143a"
+  - "0x1fffff"
+backup_admins: [backup_svc]   # accounts allowed to run ntdsutil / vssadmin
+domain_controllers: [DC-01]
+window_minutes: 30            # events on one host within this gap = one incident
+severity_points: {low: 5, medium: 15, high: 30, critical: 45}
