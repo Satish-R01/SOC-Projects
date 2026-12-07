@@ -1,0 +1,15 @@
+# Sample values for the lab. Tune for your own environment.
+web_parents: [apache2, httpd, nginx, php-fpm, php-fpm8.2, w3wp.exe, java, tomcat9]
+shell_images: [sh, bash, dash, cmd.exe, powershell.exe, pwsh.exe, python, perl]
+allowed_children: [convert, appcmd.exe]       # normal helpers a web server may start
+script_ext: [.php, .phtml, .aspx, .asp, .ashx, .jsp, .jspx]
+upload_paths: [upload, async-upload, fileman, filemanager]   # words in a URL that mean "file upload"
+deploy_users: [deploy_svc]                    # accounts allowed to write scripts into the web root
+webroots: ["/var/www/", "c:\\inetpub\\wwwroot"]
+probe_names: [shell, c99, wso, r57, b374k, cmd, webshell, backdoor]
+recon_words: [whoami, "id", uname, ipconfig, "net user", "cat /etc/passwd", hostname, "systeminfo"]
+download_words: [wget, curl, certutil, bitsadmin, invoke-webrequest]
+persist_words: [crontab, schtasks, "reg add", "useradd", "net user /add"]
+window_minutes: 30
+repeat_hits: 8                                # this many hits on one script = interactive shell use
+severity_points: {low: 5, medium: 15, high: 30, critical: 45}
