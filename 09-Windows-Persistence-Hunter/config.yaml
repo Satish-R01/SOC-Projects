@@ -1,0 +1,13 @@
+# Sample values for the lab. Tune for your own environment.
+user_writable: ["\\users\\", "\\appdata\\", "\\temp\\", "\\programdata\\", "\\public\\", "\\downloads\\"]
+lolbins: [powershell.exe, pwsh.exe, cmd.exe, mshta.exe, wscript.exe, cscript.exe, rundll32.exe, regsvr32.exe, certutil.exe, bitsadmin.exe]
+suspicious_args: ["-enc", "-encodedcommand", "-nop", "-w hidden", "downloadstring", "iex", "frombase64string", "http://", "https://", "/c "]
+trusted_publishers_paths: ["c:\\program files\\", "c:\\program files (x86)\\", "c:\\windows\\system32\\"]
+allowlist_values: [OneDrive, "Microsoft Teams", SecurityHealth, GoogleUpdate]
+run_keys: ["\\currentversion\\run", "\\currentversion\\runonce", "\\currentversion\\policies\\explorer\\run"]
+ifeo_key: "image file execution options"
+winlogon_key: "\\winlogon"
+window_minutes: 60
+severity_points: {low: 5, medium: 15, high: 30, critical: 45}
+stage_bonus: 10
+multi_mechanism_bonus: 20

@@ -12,5 +12,6 @@ SOC and blue team tools I build while learning detection, log analysis and incid
 | 06 | [Lateral Movement Detector](./06-Lateral-Movement-Detector) | Finds SMB, RDP, PsExec, WMI and remote scheduled task hops in saved host events, joins them into a movement path per incident, scores it and flags when tier 0 (domain controller) is reached, with MITRE mapping | Python, YAML, pytest |
 | 07 | [Credential Dumping Detector](./07-Credential-Dumping-Detector) | Finds LSASS memory dumps, comsvcs MiniDump, SAM hive saves, NTDS.dit theft and WDigest tampering in saved Sysmon events, joins them per host into scored incidents and says whether passwords were stolen | Python, YAML, MITRE ATT&CK |
 | 08 | [WebShell Intrusion Detector](./08-WebShell-Intrusion-Detector) | Finds web shell uploads, scripts dropped in the web root, web servers spawning shells, recon/download/persistence commands and shell name probing in saved logs, joins them per host into scored incidents and confirms a web shell. | Python, MITRE ATT&CK T1505.003 |
+| 09 | [Windows Persistence Hunter](./09-Windows-Persistence-Hunter) | Finds Run keys, scheduled tasks, services, WMI subscriptions, IFEO and Winlogon hijacks in saved host events and joins them into scored incidents with MITRE mapping. | Python, MITRE ATT&CK |
 
 Satish R - https://www.linkedin.com/in/cybersatish
