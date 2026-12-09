@@ -1,0 +1,38 @@
+{"time": "2026-12-01T04:13:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.39", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-01T04:14:00Z", "user": "ravi@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.36", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-01T04:30:00Z", "user": "asha@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.40", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-01T04:37:00Z", "user": "john@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.23", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-01T09:14:00Z", "user": "john@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-01T09:19:00Z", "user": "asha@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-01T09:42:00Z", "user": "meera@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-01T09:44:00Z", "user": "ravi@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-02T04:16:00Z", "user": "ravi@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.21", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-02T04:23:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.11", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-02T04:25:00Z", "user": "john@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.12", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-02T04:35:00Z", "user": "asha@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.30", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-02T09:13:00Z", "user": "asha@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-02T09:15:00Z", "user": "meera@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-02T09:45:00Z", "user": "john@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-02T09:47:00Z", "user": "ravi@contoso-lab.example", "op": "Send", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"to": ["colleague@contoso-lab.example"], "subject": "Weekly update"}}
+{"time": "2026-12-02T10:00:00Z", "user": "john@contoso-lab.example", "op": "New-InboxRule", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"Name": "Newsletters", "MoveToFolder": "Inbox/News"}}
+{"time": "2026-12-03T01:10:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:11:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:12:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:13:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:14:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:15:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:16:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Failed", "params": {}}
+{"time": "2026-12-03T01:20:00Z", "user": "meera@contoso-lab.example", "op": "UserLoggedIn", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {}}
+{"time": "2026-12-03T01:24:00Z", "user": "meera@contoso-lab.example", "op": "User registered security info", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"method": "Authenticator app (new device)"}}
+{"time": "2026-12-03T01:30:00Z", "user": "meera@contoso-lab.example", "op": "New-InboxRule", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"Name": ".", "ForwardTo": "fin.helpdesk@mailbox-lab.example", "DeleteMessage": true, "SubjectContainsWords": "invoice payment"}}
+{"time": "2026-12-03T01:35:00Z", "user": "meera@contoso-lab.example", "op": "Consent to application", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"app": "PDF Sign Helper", "scopes": ["Mail.Read", "Mail.Send", "offline_access"], "publisher_verified": false}}
+{"time": "2026-12-03T01:40:00Z", "user": "meera@contoso-lab.example", "op": "SearchQueryInitiated", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"query": "wire transfer bank details"}}
+{"time": "2026-12-03T01:45:00Z", "user": "meera@contoso-lab.example", "op": "MailItemsAccessed", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"count": 412, "client": "Graph API"}}
+{"time": "2026-12-03T02:10:00Z", "user": "meera@contoso-lab.example", "op": "Send", "ip": "198.51.100.77", "country": "NG", "result": "Success", "params": {"to": ["accounts@vendor-lab.example"], "subject": "Updated bank details for invoice 4471", "snippet": "please use our new account"}}
+{"time": "2026-12-04T05:00:00Z", "user": "ravi@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.22", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-04T05:50:00Z", "user": "ravi@contoso-lab.example", "op": "UserLoggedIn", "ip": "192.0.2.55", "country": "RO", "result": "Success", "params": {}}
+{"time": "2026-12-04T05:58:00Z", "user": "ravi@contoso-lab.example", "op": "Set-Mailbox", "ip": "192.0.2.55", "country": "RO", "result": "Success", "params": {"ForwardingSmtpAddress": "smtp:backup.copy@mailbox-lab.example"}}
+{"time": "2026-12-05T04:00:00Z", "user": "asha@contoso-lab.example", "op": "UserLoggedIn", "ip": "203.0.113.12", "country": "IN", "result": "Success", "params": {}}
+{"time": "2026-12-05T20:00:00Z", "user": "asha@contoso-lab.example", "op": "UserLoggedIn", "ip": "192.0.2.90", "country": "SG", "result": "Success", "params": {}}
+{"time": "2026-12-06T08:00:00Z", "user": "asha@contoso-lab.example", "op": "New-InboxRule", "ip": "203.0.113.10", "country": "IN", "result": "Success", "params": {"Name": "AP mail", "MoveToFolder": "Archive", "SubjectContainsWords": "invoice"}}
+{bad json line

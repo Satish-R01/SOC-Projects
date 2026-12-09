@@ -1,0 +1,13 @@
+# Sample values for the lab. Tune for your own tenant.
+internal_domains: [contoso-lab.example]
+home_countries: [IN]
+impossible_travel_minutes: 120
+risky_scopes: [Mail.Read, Mail.ReadWrite, Mail.Send, offline_access, Files.ReadWrite.All, MailboxSettings.ReadWrite]
+rule_keywords: [invoice, payment, bank, wire, swift, payroll, salary, password, security]
+hidden_folders: [RSS Feeds, Archive, Conversation History, Deleted Items, RSS Subscriptions]
+mass_access_threshold: 150
+external_send_threshold: 8
+money_words: [invoice, "bank details", "wire", "new account", "payment", "ifsc", "swift"]
+window_hours: 48
+severity_points: {low: 5, medium: 15, high: 30, critical: 45}
+stage_points: {initial_access: 10, persistence: 15, collection: 10, fraud: 25}
