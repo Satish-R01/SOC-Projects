@@ -1,0 +1,11 @@
+# Sample values for the lab cluster. Tune for your own cluster.
+admin_users: [kubernetes-admin, ci-deployer]
+system_namespaces: [kube-system, kube-public]
+security_namespaces: [monitoring, falco, security]
+secret_read_threshold: 5
+forbidden_threshold: 6
+bad_image_keywords: [xmrig, miner, cryptonight, kinsing]
+allowed_registries: [registry.lab.example, registry.k8s.io]
+window_hours: 6
+severity_points: {low: 5, medium: 15, high: 30, critical: 45}
+stage_points: {initial_access: 10, discovery: 5, privilege_escalation: 15, credential_access: 15, execution: 10, persistence: 15, defense_evasion: 10}
