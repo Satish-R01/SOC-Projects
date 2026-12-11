@@ -1,0 +1,14 @@
+# thresholds for the exfiltration rules (lab sample values)
+large_upload_bytes: 50000000        # total bytes out to one destination per host
+cloud_upload_bytes: 5000000         # upload to personal cloud storage
+personal_cloud_domains: [mega.example, filedrop.example, sharebox.example, pastebin-lab.example]
+dns_min_unique_subdomains: 30
+dns_min_label_len: 30
+dns_min_entropy: 3.5
+business_hours: [8, 19]             # UTC hours, outside = off hours
+mass_download_count: 200
+archive_tools: [7z.exe, rar.exe, zip, tar, 7za]
+correlation_window_minutes: 240
+min_incident_score: 30
+weights: {large_upload: 25, cloud_upload: 30, dns_tunnel: 35, off_hours: 10, mass_download: 25, staging: 25}
+chain_bonus: 25

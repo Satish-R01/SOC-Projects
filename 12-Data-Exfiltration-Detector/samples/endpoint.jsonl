@@ -1,0 +1,1 @@
+{"ts": "2026-11-21T01:40:00Z", "host": "WS-FIN-03", "image": "C:\\Tools\\7z.exe", "cmd": "7z.exe a -hpLABPASS D:\\stage\\fin.7z D:\\fin\\*"}
