@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Administrator",
+    "enabled": true,
+    "pwd_last_set": "2023-04-02",
+    "last_logon": "2026-12-09",
+    "admincount": true,
+    "pwd_never_expires": true
+  },
+  {
+    "name": "krbtgt",
+    "enabled": true,
+    "pwd_last_set": "2022-01-15",
+    "last_logon": null
+  },
+  {
+    "name": "da.ravi",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09",
+    "admincount": true
+  },
+  {
+    "name": "svc_sql",
+    "enabled": true,
+    "pwd_last_set": "2024-02-10",
+    "last_logon": "2026-12-09",
+    "spn": [
+      "MSSQLSvc/sql01.lab.example:1433"
+    ],
+    "admincount": true,
+    "pwd_never_expires": true
+  },
+  {
+    "name": "svc_backup",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09",
+    "dont_req_preauth": true
+  },
+  {
+    "name": "helpdesk.anil",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09"
+  },
+  {
+    "name": "intern.priya",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09"
+  },
+  {
+    "name": "hr.meena",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09"
+  },
+  {
+    "name": "old.vendor",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-03-01"
+  },
+  {
+    "name": "ex.employee",
+    "enabled": false,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2025-01-01"
+  },
+  {
+    "name": "svc_sync",
+    "enabled": true,
+    "pwd_last_set": "2026-10-01",
+    "last_logon": "2026-12-09"
+  }
+]

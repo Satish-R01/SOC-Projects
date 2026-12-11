@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Map-Drives-2019",
+    "cpassword": "FAKE-LAB-VALUE-NOT-A-REAL-CPASSWORD",
+    "cpassword_user": "LAB\\localsupport"
+  },
+  {
+    "name": "Default Domain Policy"
+  }
+]

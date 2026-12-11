@@ -1,0 +1,37 @@
+[
+  {
+    "name": "DC01",
+    "is_dc": true,
+    "laps": false,
+    "unconstrained_delegation": true
+  },
+  {
+    "name": "SQL01",
+    "laps": true,
+    "local_admins": [
+      "IT-Tier0"
+    ]
+  },
+  {
+    "name": "FILE01",
+    "laps": true,
+    "unconstrained_delegation": true,
+    "local_admins": [
+      "Helpdesk"
+    ]
+  },
+  {
+    "name": "WS-HR-01",
+    "laps": false,
+    "local_admins": [
+      "Helpdesk"
+    ]
+  },
+  {
+    "name": "WS-IT-02",
+    "laps": true,
+    "local_admins": [
+      "Interns"
+    ]
+  }
+]

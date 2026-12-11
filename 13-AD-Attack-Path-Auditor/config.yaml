@@ -1,0 +1,21 @@
+# AD Attack Path Auditor - lab values
+snapshot_date: "2026-12-11"          # date the AD export was taken (used for ages)
+stale_days: 90                       # enabled account with no logon for this long
+admin_pwd_max_days: 365              # privileged password older than this
+krbtgt_max_days: 180                 # krbtgt password should rotate
+tier0_groups: ["Domain Admins", "Enterprise Admins", "Administrators", "Schema Admins", "Account Operators", "Backup Operators"]
+dangerous_rights: ["GenericAll", "GenericWrite", "WriteDacl", "WriteOwner", "ForceChangePassword", "AddMember", "AllExtendedRights"]
+dcsync_rights: ["DS-Replication-Get-Changes", "DS-Replication-Get-Changes-All"]
+max_path_len: 8
+weights:
+  ADP001: 30   # kerberoastable privileged account
+  ADP002: 25   # AS-REP roastable account
+  ADP003: 30   # unconstrained delegation on non-DC
+  ADP004: 35   # DCSync rights for non-admin
+  ADP005: 40   # GPP cpassword in SYSVOL
+  ADP006: 20   # dangerous ACL on tier 0 object
+  ADP007: 15   # old privileged password / never expires
+  ADP008: 20   # krbtgt not rotated
+  ADP009: 10   # stale enabled account
+  ADP010: 10   # computer without LAPS
+  ADP011: 45   # attack path from normal user to Domain Admins

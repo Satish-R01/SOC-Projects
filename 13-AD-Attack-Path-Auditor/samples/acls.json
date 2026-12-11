@@ -1,0 +1,27 @@
+[
+  {
+    "principal": "svc_sync",
+    "target": "lab.example",
+    "right": "DS-Replication-Get-Changes"
+  },
+  {
+    "principal": "svc_sync",
+    "target": "lab.example",
+    "right": "DS-Replication-Get-Changes-All"
+  },
+  {
+    "principal": "Helpdesk",
+    "target": "IT-Tier0",
+    "right": "AddMember"
+  },
+  {
+    "principal": "HR",
+    "target": "intern.priya",
+    "right": "ForceChangePassword"
+  },
+  {
+    "principal": "Domain Admins",
+    "target": "lab.example",
+    "right": "GenericAll"
+  }
+]

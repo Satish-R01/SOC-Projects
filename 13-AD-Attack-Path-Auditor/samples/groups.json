@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Domain Admins",
+    "members": [
+      "Administrator",
+      "da.ravi",
+      "IT-Tier0"
+    ]
+  },
+  {
+    "name": "IT-Tier0",
+    "members": [
+      "svc_sql"
+    ]
+  },
+  {
+    "name": "Enterprise Admins",
+    "members": [
+      "Administrator"
+    ]
+  },
+  {
+    "name": "Administrators",
+    "members": [
+      "Domain Admins",
+      "Enterprise Admins"
+    ]
+  },
+  {
+    "name": "Helpdesk",
+    "members": [
+      "helpdesk.anil"
+    ]
+  },
+  {
+    "name": "Interns",
+    "members": [
+      "intern.priya"
+    ]
+  },
+  {
+    "name": "HR",
+    "members": [
+      "hr.meena"
+    ]
+  }
+]
