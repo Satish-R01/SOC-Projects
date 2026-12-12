@@ -1,0 +1,29 @@
+brands:
+  microsoft: [microsoft.com, office.com, outlook.com]
+  paypal: [paypal.com]
+  dhl: [dhl.com]
+  docusign: [docusign.com, docusign.net]
+internal_domains: [corp.example]
+shorteners: [bit.example, tinyurl.example, short.example]
+risky_extensions: [".iso", ".img", ".html", ".htm", ".js", ".vbs", ".lnk", ".xlsm", ".docm", ".hta", ".scr", ".exe", ".zip"]
+urgency_words: [urgent, immediately, suspended, verify, expires, "action required", "final notice", "password", invoice, overdue]
+max_lookalike_distance: 2
+weights:
+  spf_fail: 15
+  dkim_fail: 10
+  dmarc_fail: 15
+  reply_to_mismatch: 15
+  display_spoof: 20
+  lookalike_domain: 25
+  ip_url: 20
+  shortener: 10
+  punycode: 20
+  link_text_mismatch: 20
+  risky_attachment: 25
+  double_extension: 25
+  urgency: 5
+campaign:
+  min_size: 2
+  size_bonus: 8
+  recipient_bonus: 3
+  max_bonus: 30

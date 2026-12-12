@@ -1,0 +1,13 @@
+From: support@xn--paypa-7ve.example
+To: meena@corp.example
+Subject: Your PayPal account is suspended
+Date: Mon, 07 Dec 2026 09:11:00 +0000
+Message-ID: <0011@mail.lab.example>
+Return-Path: support@xn--paypa-7ve.example
+Authentication-Results: mx.corp.example; spf=fail dkim=none dmarc=fail
+Reply-To: x@other.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Verify now https://xn--paypa-7ve.example/login

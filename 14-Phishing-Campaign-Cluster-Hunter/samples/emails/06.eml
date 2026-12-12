@@ -1,0 +1,25 @@
+From: "DHL Express" <billing@dhl-parcels.example>
+To: accounts@corp.example
+Subject: Final notice: invoice overdue
+Date: Mon, 07 Dec 2026 09:06:00 +0000
+Message-ID: <0006@mail.lab.example>
+Return-Path: billing@dhl-parcels.example
+Authentication-Results: mx.corp.example; spf=softfail dkim=none dmarc=fail
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8437689753545187781=="
+
+--===============8437689753545187781==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please open the attached invoice.
+
+--===============8437689753545187781==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_2026.pdf.html"
+MIME-Version: 1.0
+
+PGh0bWw+bGFiLXNhbXBsZS1hdHRhY2htZW50LWI8L2h0bWw+
+
+--===============8437689753545187781==--

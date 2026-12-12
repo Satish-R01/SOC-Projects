@@ -1,0 +1,28 @@
+From: "Microsoft Account Team" <security@micr0soft-support.example>
+To: john@corp.example
+Subject: Action required: your password expires today
+Date: Mon, 07 Dec 2026 09:04:00 +0000
+Message-ID: <0004@mail.lab.example>
+Return-Path: bounce@mailer.badhost.example
+Authentication-Results: mx.corp.example; spf=fail dkim=none dmarc=fail
+Reply-To: helpdesk@gmail-support.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2988523362349683021=="
+
+--===============2988523362349683021==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Verify your password immediately: https://login.micr0soft-support.example/ver=
+ify?u=3Djohn
+
+--===============2988523362349683021==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Your password expires today.</p><a href=3D"https://login.micr0soft-support=
+.example/verify?u=3Djohn">https://office.com/login</a>
+
+--===============2988523362349683021==--

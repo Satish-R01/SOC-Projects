@@ -1,0 +1,25 @@
+From: hr@corp.example
+To: ravi@corp.example
+Subject: Holiday calendar 2027
+Date: Mon, 07 Dec 2026 09:13:00 +0000
+Message-ID: <0013@mail.lab.example>
+Return-Path: hr@corp.example
+Authentication-Results: mx.corp.example; spf=pass dkim=pass dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4281204970852791194=="
+
+--===============4281204970852791194==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Attached is the calendar.
+
+--===============4281204970852791194==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="holidays.pdf"
+MIME-Version: 1.0
+
+JVBERi1sYWI=
+
+--===============4281204970852791194==--

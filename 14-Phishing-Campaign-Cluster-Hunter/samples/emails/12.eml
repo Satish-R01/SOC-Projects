@@ -1,0 +1,12 @@
+From: newsletter@news.vendor.example
+To: asha@corp.example
+Subject: Monthly product newsletter
+Date: Mon, 07 Dec 2026 09:12:00 +0000
+Message-ID: <0012@mail.lab.example>
+Return-Path: newsletter@news.vendor.example
+Authentication-Results: mx.corp.example; spf=pass dkim=pass dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Hello! Release notes inside. https://news.vendor.example/notes

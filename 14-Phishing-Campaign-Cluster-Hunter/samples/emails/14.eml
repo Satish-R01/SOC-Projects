@@ -1,0 +1,12 @@
+From: "Microsoft" <no-reply@microsoft.com>
+To: john@corp.example
+Subject: Your Microsoft 365 invoice
+Date: Mon, 07 Dec 2026 09:14:00 +0000
+Message-ID: <0014@mail.lab.example>
+Return-Path: no-reply@microsoft.com
+Authentication-Results: mx.corp.example; spf=pass dkim=pass dmarc=pass
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Invoice available in the admin portal.
