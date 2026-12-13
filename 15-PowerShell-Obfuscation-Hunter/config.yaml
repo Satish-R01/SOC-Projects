@@ -1,0 +1,15 @@
+window_minutes: 30
+entropy_threshold: 5.0
+suspicious_parents: [winword.exe, excel.exe, outlook.exe, wmiprvse.exe, mshta.exe, wscript.exe, cscript.exe]
+rules:
+  PS001: {name: "Encoded command", weight: 25, mitre: "T1059.001, T1027"}
+  PS002: {name: "Download cradle", weight: 35, mitre: "T1105, T1059.001"}
+  PS003: {name: "AMSI tampering string", weight: 45, mitre: "T1562.001"}
+  PS004: {name: "Reflective assembly load", weight: 40, mitre: "T1620"}
+  PS005: {name: "String obfuscation (format operator, concat, char codes)", weight: 25, mitre: "T1027"}
+  PS006: {name: "Nested encoding (decoded script is encoded again)", weight: 30, mitre: "T1027"}
+  PS007: {name: "Suspicious parent process", weight: 25, mitre: "T1204.002"}
+  PS008: {name: "Execution policy bypass or hidden window", weight: 10, mitre: "T1059.001"}
+tactic_bonus: 10
+obfuscation_min_hits: 3
+max_decode_depth: 3
